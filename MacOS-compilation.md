@@ -1,8 +1,7 @@
 # MacOS compilation
 
-Owner: ankit
 
-- I suggest using GCC and Intel MKL (oneapi) for compilation.
+- we suggest using GCC and Intel MKL (oneapi) for compilation.
 - Clone to  `BigWham_Dev` and change branch to `Brice/dev`
 
 ```bash
@@ -57,10 +56,10 @@ git clone -b Brice/dev git@github.com:GeoEnergyLab-EPFL/BigWham.git BigWham_Dev
     export PYTHONPATH=${BIGWHAM_PROJECT_DIR}/build/interfaces/python
     
     # You can use the following also to add the pythonpath in your python scripts
-    ```python
-    import sys
-    sys.path.append("${BIGWHAM_PROJECT_DIR}/build/interfaces/python")
-    ```
+    
+    `import sys`
+    `sys.path.append("${BIGWHAM_PROJECT_DIR}/build/interfaces/python")`
+    
     
     # to test the python interface
     # penny shape crack solution under Mode-I uniform loading with DD boundary conditions, you will get around 0.85 error in computed traction for the given mesh provided in the test folder
