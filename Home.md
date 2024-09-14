@@ -14,9 +14,9 @@ git clone -b Brice/dev git@github.com:GeoEnergyLab-EPFL/BigWham.git
 
 [AMD cluster compilation](https://github.com/GeoEnergyLab-EPFL/BigWham/wiki/AMD-compilation)
 
-[MacOS compilation](BigWham%20(Brice%20dev)%209c9f9c6cd8f74e9d80a34a762b76da3b/MacOS%20compilation%20e62ed07844754323a7433b81f37caf7a.md)
+[MacOS compilation](https://github.com/GeoEnergyLab-EPFL/BigWham/wiki/MacOS-compilation)
 
-[Ubuntu compilation](BigWham%20(Brice%20dev)%209c9f9c6cd8f74e9d80a34a762b76da3b/Ubuntu%20compilation%20989359eba265456dbff9361ca6afaad3.md)
+[Ubuntu compilation](https://github.com/GeoEnergyLab-EPFL/BigWham/wiki/Ubuntu-compilation)
 
 ### Example problems
 
