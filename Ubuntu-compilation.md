@@ -1,14 +1,14 @@
 - `lsb_release -a` : Note your OS
 - Install intel oneapi on Debian system
 [https://www.intel.com/content/www/us/en/developer/tools/oneapi/base-toolkit-download.html?operatingsystem=mac&distributions=online](https://www.intel.com/content/www/us/en/developer/tools/oneapi/base-toolkit-download.html?operatingsystem=mac&distributions=online)
-    - # download the key to system keyring
+    - Download the key to system keyring
         
         ```bash
         
         wget -O- https://apt.repos.intel.com/intel-gpg-keys/GPG-PUB-KEY-INTEL-SW-PRODUCTS.PUB | gpg --dearmor | sudo tee /usr/share/keyrings/oneapi-archive-keyring.gpg > /dev/null
         ```
         
-    - # add signed entry to apt sources and configure the APT client to use the Intel repository:
+    - Add signed entry to apt sources and configure the APT client to use the Intel repository:
         
         ```bash
         
