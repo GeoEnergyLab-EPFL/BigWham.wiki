@@ -1,7 +1,3 @@
-# BigWham (Brice/dev)
-
----
-
 ### Github Repo
 
 https://github.com/GeoEnergyLab-EPFL/BigWham
