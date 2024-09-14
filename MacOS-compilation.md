@@ -1,7 +1,4 @@
-# MacOS compilation
-
-
-- we suggest using GCC and Intel MKL (oneapi) for compilation.
+- We suggest using GCC and Intel MKL (oneapi) for compilation.
 - Clone to  `BigWham_Dev` and change branch to `Brice/dev`
 
 ```bash
