@@ -1,7 +1,5 @@
 # AMD cluster compilation
 
-Owner: ankit
-
 - paris cluster : ssh [madariaga.geologie.ens.fr](mailto:cheng@madariaga.geologie.ens.fr)
 - need Intel compiler and OpenBLAS
 
