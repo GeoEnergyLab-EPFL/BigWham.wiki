@@ -55,7 +55,7 @@ julia --project=.
 # now come out of julia REPL using ctrl+D
 mkdir build
 cd build
-cmake -DCMAKE_CXX_STANDARD=17 -DIL_MATH_VENDOR=OpenBLAS -DPython3_EXECUTABLE=/cm/shared/apps/python-3.10.0/bin/python3.10 -DBIGWHAM_JULIA_INTERFACE=ON -DCBLAS_INCLUDE_DIR=/cm/shared/apps/openblas/latest/include -DBLAS_LIBRARIES=/cm/shared/apps/openblas/latest/lib/libopenblas.so -DJULIA_EXECUTABLE="julia --project=/home/agupta/geolab/BigWham" ..
+cmake -DCMAKE_CXX_STANDARD=17 -DIL_MATH_VENDOR=OpenBLAS -DPython3_EXECUTABLE=/cm/shared/apps/python-3.10.0/bin/python3.10 -DBIGWHAM_JULIA_INTERFACE=ON -DJULIA_EXECUTABLE="julia --project=/home/agupta/geolab/BigWham" ..
 make -j28
 ```
 
