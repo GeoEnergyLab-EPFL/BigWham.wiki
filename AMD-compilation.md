@@ -55,6 +55,7 @@ julia --project=.
 # now come out of julia REPL using ctrl+D
 mkdir build
 cd build
+# you need to mention here correct path of bigwham folder in julia executable (`/home/FOO/BigWham`) -DJULIA_EXECUTABLE="julia --project=/home/FOO/BigWham"
 cmake -DCMAKE_CXX_STANDARD=17 -DIL_MATH_VENDOR=OpenBLAS -DPython3_EXECUTABLE=/cm/shared/apps/python-3.10.0/bin/python3.10 -DBIGWHAM_JULIA_INTERFACE=ON -DJULIA_EXECUTABLE="julia --project=/home/agupta/geolab/BigWham" ..
 make -j28
 ```
