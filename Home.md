@@ -22,9 +22,9 @@ git clone -b Brice/dev git@github.com:GeoEnergyLab-EPFL/BigWham.git
 
 [Griffith crack](BigWham%20(Brice%20dev)%209c9f9c6cd8f74e9d80a34a762b76da3b/Griffith%20crack%20373a60d27f6c49809e587ab29858a303.md)
 
-[Penny shape crack](BigWham%20(Brice%20dev)%209c9f9c6cd8f74e9d80a34a762b76da3b/Penny%20shape%20crack%20d23c9cf2128747b099a37ef5c9618d4d.md)
+[Penny shaped crack](BigWham%20(Brice%20dev)%209c9f9c6cd8f74e9d80a34a762b76da3b/Penny%20shape%20crack%20d23c9cf2128747b099a37ef5c9618d4d.md)
 
-[Penny Shape Crack: AxiSym Kernel](BigWham%20(Brice%20dev)%209c9f9c6cd8f74e9d80a34a762b76da3b/Penny%20Shape%20Crack%20AxiSym%20Kernel%20db3105f3dcfb4db896e6aff13eaf1521.md)
+[Penny Shaped Crack: AxiSym Kernel](BigWham%20(Brice%20dev)%209c9f9c6cd8f74e9d80a34a762b76da3b/Penny%20Shape%20Crack%20AxiSym%20Kernel%20db3105f3dcfb4db896e6aff13eaf1521.md)
 
 [Rectangular Kernels](BigWham%20(Brice%20dev)%209c9f9c6cd8f74e9d80a34a762b76da3b/Rectangular%20Kernels%20f1374e9eb90c4007864563ffa3cb56b4.md)
 
