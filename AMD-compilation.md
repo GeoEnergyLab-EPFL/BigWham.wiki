@@ -34,11 +34,9 @@ export PYTHONPATH=/home/agupta/BigWham/build/interfaces/python
 
 cmake -DCMAKE_CXX_STANDARD=17 -DIL_MATH_VENDOR=OpenBLAS -DPython3_EXECUTABLE=/home/agupta/gelab_venv/bin/python ..
 ```
-## GCC Compilation with pybind11
+## GCC Compilation with pybind11 and openblas
 
 ```bash
-# To compile with Julia interface, only GCC compiler is working
-# as CxxWrap seems to be compiled with GCC compilers
 git clone -b Brice/dev git@github.com:GeoEnergyLab-EPFL/BigWham.git
 srun --pty bash -l
 module purge
