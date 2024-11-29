@@ -18,7 +18,7 @@ cd build
 srun --pty bash -l
 module purge
 module load Intel-onaAPI-HPC/compiler/latest Intel-onaAPI-HPC/compiler-rt/latest python/3.10.0 openblas/latest gcc
-# NEED TO LOCALLY INSTALL GIT in '$HOME/git' to git clone pybind11
+# MAY BE YOU NEED TO LOCALLY INSTALL GIT in '$HOME/git' to git clone pybind11 BUT CAN TRY WITHOUT IT
 # https://git-scm.com/download/linux (INSTALL TARBALL)
 export PATH=$HOME/git/bin:$PATH
 CXX=/cm/shared/apps/intel/oneapi/compiler/latest/linux/bin/intel64/icc cmake -DIL_MATH_VENDOR=OpenBLAS -DPython3_EXECUTABLE=/cm/shared/apps/python-3.10.0/bin/python3.10 ..
