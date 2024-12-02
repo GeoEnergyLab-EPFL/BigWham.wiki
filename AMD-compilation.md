@@ -48,6 +48,8 @@ mkdir build
 cd build
 cmake -DCMAKE_CXX_STANDARD=17 -DIL_MATH_VENDOR=OpenBLAS -DPython3_EXECUTABLE=/cm/shared/apps/python-3.10.0/bin/python3.10 ..
 make -j28
+# bigwham is installed now
+# Its better to make a python venv now using `/cm/shared/apps/python-3.10.0/bin/python3.10` python
 ```
 
 
