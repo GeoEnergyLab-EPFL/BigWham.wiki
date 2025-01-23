@@ -1,4 +1,4 @@
-- Griffith Crack (2D)
+## Griffith Crack (2D)
 ```julia
 # Julia code blocks use ##
 ## %%
