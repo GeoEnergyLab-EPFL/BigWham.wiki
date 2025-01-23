@@ -98,11 +98,10 @@ GetFilesDate[]
 
 ## OpenBLAS Installation
     
-    - This may work if you have Apple M1/M2 Silicon chips instead of Intel (Not tested)
-    - In future, we should try to make it work with Intel oneapi.
-    - Mathematica interface has compilation issue while using openblas.
-    - [https://brew.sh/](https://brew.sh/)
-    - [https://formulae.brew.sh/formula/openblas](https://formulae.brew.sh/formula/openblas)
+- This may work if you have Apple M1/M2 Silicon chips instead of Intel (Not tested)
+- Mathematica interface has compilation issue while using openblas.
+- Install OpenBLAS using [https://brew.sh/](https://brew.sh/)
+- [https://formulae.brew.sh/formula/openblas](https://formulae.brew.sh/formula/openblas)
     
 ```bash
     # Note this may not work if you switch ON BigWham Mathematica interface
