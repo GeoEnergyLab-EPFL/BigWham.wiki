@@ -1,5 +1,7 @@
-- `lsb_release -a` : Note your OS
-- Install intel oneapi on Debian system
+- Tested with Ubuntu LTS 22 and 24
+- Note your OS: `lsb_release -a`
+- Use Intel OneAPI for BLAS if you have Intel processor
+- Install Intel OneApi on Debian system
 [https://www.intel.com/content/www/us/en/developer/tools/oneapi/base-toolkit-download.html?operatingsystem=mac&distributions=online](https://www.intel.com/content/www/us/en/developer/tools/oneapi/base-toolkit-download.html?operatingsystem=mac&distributions=online)
     - Download the key to system keyring
         
@@ -28,19 +30,6 @@
         . /opt/intel/oneapi/setvars.sh
         ```
         
-- Known issues
-
-```bash
-# Issue with ONEAPI 2021
-INTEL MKL ERROR: /opt/intel/oneapi/mkl/2021.4.0/lib/intel64/libmkl_avx512.so.1: undefined symbol: mkl_sparse_optimize_bsr_trsm_i8.
-Intel MKL FATAL ERROR: Cannot load libmkl_avx512.so.1 or libmkl_def.so.1.
-## Solution
-update your oneapi
-
-# Pybind11 with Python 3.11 not working
-## Solution
-Install less than Python 3.10
-```
 
 - Compile
     
@@ -275,4 +264,19 @@ python3 ./rep_test.py
 
 ```jsx
 sudo sync; echo 2 > /proc/sys/vm/drop_caches
+```
+
+
+- Known issues
+
+```bash
+# Issue with ONEAPI 2021
+INTEL MKL ERROR: /opt/intel/oneapi/mkl/2021.4.0/lib/intel64/libmkl_avx512.so.1: undefined symbol: mkl_sparse_optimize_bsr_trsm_i8.
+Intel MKL FATAL ERROR: Cannot load libmkl_avx512.so.1 or libmkl_def.so.1.
+## Solution
+update your oneapi
+
+# Pybind11 with Python 3.11 not working
+## Solution
+Install less than Python 3.10
 ```
