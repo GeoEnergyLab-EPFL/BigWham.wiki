@@ -12,7 +12,7 @@ git clone -b Brice/dev git@github.com:GeoEnergyLab-EPFL/BigWham.git
 
 ### Compilation instructions
 
-[AMD cluster compilation](https://github.com/GeoEnergyLab-EPFL/BigWham/wiki/AMD-compilation)
+[HPC cluster compilation](https://github.com/GeoEnergyLab-EPFL/BigWham/wiki/AMD-compilation)
 
 [MacOS compilation](https://github.com/GeoEnergyLab-EPFL/BigWham/wiki/MacOS-compilation)
 
