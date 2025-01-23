@@ -110,19 +110,19 @@ GetFilesDate[]
 - Install clang using brew (Don’t use MacOS default clang++) [Use GCC recommended, Clang not working with Mathematica interface]
     
     [https://brew.sh/](https://brew.sh/)
-    
-    ```bash
+   
+```bash
     
     brew install llvm libomp
     
     # check the installation directory of clang++, you need it while compiling BigWham
     # in my case it is
     # /usr/local/Cellar/llvm/15.0.7_1/bin/clang++
-    ```
+```
     
-    ---
+---
     
-    ### OpenBLAS Installation
+## OpenBLAS Installation
     
     - This may work if you have Apple M1/M2 Silicon chips instead of Intel (Not tested)
     - In future, we should try to make it work with Intel oneapi.
@@ -130,7 +130,7 @@ GetFilesDate[]
     - [https://brew.sh/](https://brew.sh/)
     - [https://formulae.brew.sh/formula/openblas](https://formulae.brew.sh/formula/openblas)
     
-    ```bash
+```bash
     # Note this may not work if you switch ON BigWham Mathematica interface
     # so make sure that its turned off using -DBIGWHAM_MATHEMATICA_INTERFACE=OFF
     
@@ -160,10 +160,5 @@ GetFilesDate[]
     # Expected error is 0.85
     cd src/examples
     ./rep_test
-    ```
+ ```
     
-    ### Test BigWham
-    
-    follow below link on Ubuntu compilation page
-    
-    [Test BigWham](Ubuntu%20compilation%20989359eba265456dbff9361ca6afaad3.md)
