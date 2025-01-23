@@ -223,46 +223,46 @@ cd src/examples
 ./rep_test
 
 ## Run google tests
-- assuming you compiled using -DBIGWHAM_TESTING=ON
-**```
+# assuming you compiled using -DBIGWHAM_TESTING=ON
+
 cd build
 ./BigWhamElasUnitTest
 ```
-## Test mathematica interface
-- use the following line in mathematica
-```**
-PacletDirectoryLoad["/home/ankit/geolab/dev_bigwham/build/interfaces/mathematica"]
+## Test Mathematica (Wolfram) interface
+Use the following line in Mathematica
+```wolfram
+PacletDirectoryLoad["/home/FOO/BigWham/build/interfaces/mathematica"]
 << BigWhamLink`
 $BigWhamVersion
 GetFilesDate[]
 ```
-## Test the python inteface
-- install required packages
+
+## Test the Python interface
 ```
+# install required packages
+
 python3 -m pip install jupyter scipy matplotlib numpy jupyterlab multimethod dill pygmsh
-```
-- Set your pythonpath
-- may be put it in `~/.bashrc`
-```
+
+# Set your pythonpath
+## may be put it in `~/.bashrc`
+
 export PYTHONPATH="/home/ankit/geolab/BigWham/build/interfaces/python"
-```
-- check this from build folder
-```
+
+# check this from build folder
+
 cd  build
 python3 -c "import os;os.chdir('./interfaces/python');import py_bigwham"
-```
-- run penny shape test in python
-```
+
+# run penny shape test in python
+
 cd build
 cd src/examples
 python3 ./rep_test.py
+
 ```
-```
 
 
-
-
-## Known issues
+## Known Issues
 
 ```
 # Issue with ONEAPI 2021
