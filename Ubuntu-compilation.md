@@ -81,10 +81,10 @@
     # with clang
     cmake -DCMAKE_CXX_COMPILER=clang++ - ..
     make -j2
-    ```
+```
     
 ## Python Interface
-    ```
+```bash
     python3 -m pip install jupyter scipy matplotlib numpy jupyterlab
     
     # you can edit your pythonpath
