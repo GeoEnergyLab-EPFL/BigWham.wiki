@@ -32,8 +32,7 @@
         
 
 ## Compile
-    
-    ```
+```bash
     # CAUTION: YOU NEED CMAKE VERSION GREATER THAN 3.18
     ## Clone repo and switch to Brice/dev branch (you may need to setup ssh key for yr github account)
     sudo apt install git
@@ -85,7 +84,6 @@
     ```
     
 ## Python Interface
-    
     ```
     python3 -m pip install jupyter scipy matplotlib numpy jupyterlab
     
@@ -107,13 +105,11 @@
     
     ## check this from build folder
     python -c "import os;os.chdir('./interfaces/python');import py_bigwham"
-    ```
+```
     
 
 ## Python virtual env using `venv`
-    
-    ```
-    
+```bash
     # make python venv (preferred) ~/foo_venv is name of the virtual env, you can have your own name
     sudo apt install python3-venv # try other versions otherwise
     python3 -m venv ~/geolab_venv  # or python
@@ -142,11 +138,9 @@
     
     python3 -m pip install jupyter scipy matplotlib numpy jupyterlab ipykernel mpmath cmake py-ubjson dataclasses-json numba meshio numpy dill pygmsh multimethod pip -U
     
-    ```
+```
     
 ## Python virtual environment using `pipenv`
-
-
 ```
 python3 -m pip install --user pipenv
 
