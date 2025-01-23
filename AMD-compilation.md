@@ -1,4 +1,3 @@
-# AMD cluster compilation
 - This is an example of compilation steps for an HPC cluster with an AMD processor 
 - need GCC and OpenBLAS
 
