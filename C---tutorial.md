@@ -1,5 +1,3 @@
-# Tutorial
-
 
 
 ## Element Type
@@ -11,7 +9,7 @@ using Tri0 = bie::Triangle<0>;
 
 ## Mesh
       
-- Mesh: getCollocationPoints, local to global and global to local transformation of traction and DD vectors
+Mesh: getCollocationPoints, local to global and global to local transformation of traction and DD vectors
     
 ```cpp
     #include "core/BEMesh.h"
@@ -24,7 +22,7 @@ using Tri0 = bie::Triangle<0>;
     
 ## Kernel
     
-- Each Kernel need to define the following virtual `influence` function of `BIE_Kernel` class
+Each Kernel need to define the following virtual `influence` function of `BIE_Kernel` class
         
 ```cpp
         // Source Element : source_elt
@@ -77,10 +75,14 @@ For example
     // eps_aca: Indirect way to give maximum rank of compression to ACA (approx SVD)
     bie::Hmat<double> h_(M, hr, eps_aca);
     
-    // Mat vector operation using H-mat
+  
+ ```
+
+## Mat vec operation
+```cpp
+  // Mat vector operation using H-mat
     // dd: displacement discontunity vector at collocation points
     // trac: traction vector at collocation poitns
     // Right now dd and trac should be in local element coordinate system
     trac = h_.matvec(dd);
- ```
-    
+```    
