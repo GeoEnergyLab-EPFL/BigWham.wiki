@@ -39,15 +39,7 @@ git clone -b Brice/dev git@github.com:GeoEnergyLab-EPFL/BigWham.git BigWham_Dev
     # Modify following using paths from your machine
     cmake -DCMAKE_CXX_COMPILER=/usr/local/Cellar/gcc/12.2.0/bin/g++-12 -DBIGWHAM_TESTING=ON -DBIGWHAM_MATHEMATICA_INTERFACE=ON  -DPython3_EXECUTABLE=/usr/local/bin/python3 ..
     
-    # NOT RECOMMENDED USE GCC
-    # For Clang++ (issue with openmp in mathematical interface) # note may be you have different clang++ installation dir using brew
-    brew install llvm libomp
-    cmake -DCMAKE_CXX_COMPILER=/usr/local/Cellar/llvm/15.0.7_1/bin/clang++ -DPython3_EXECUTABLE=/usr/local/bin/local/python3 ..
-    make -j8
-    
-    # You MAY have to define CMAKE_PREFIX_PATH for intel blas, if the above doesn't work or you have weird installation on Intel MKL library
-    cmake -DCMAKE_CXX_COMPILER=/usr/local/Cellar/llvm/15.0.7_1/bin/clang++ -DPython3_EXECUTABLE=/usr/bin/local/python3 -DCMAKE_PREFIX_PATH="/opt/intel/oneapi/mkl/latest" ..
-    
+ 
     # Add PYTHONPATH
     # change yr BIGWHAM_PROJECT_DIR as per your system folder structure below
     export PYTHONPATH=${BIGWHAM_PROJECT_DIR}/build/interfaces/python
