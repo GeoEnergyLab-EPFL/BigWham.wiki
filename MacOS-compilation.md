@@ -1,5 +1,5 @@
 - We suggest using GCC and Intel MKL (oneapi) for compilation.
-- Clone to  `BigWham_Dev` and change branch to `Brice/dev`
+- Clone BigWham and change branch to `Brice/dev`
 
 ```bash
 git clone -b Brice/dev git@github.com:GeoEnergyLab-EPFL/BigWham.git BigWham_Dev
@@ -15,9 +15,9 @@ git clone -b Brice/dev git@github.com:GeoEnergyLab-EPFL/BigWham.git BigWham_Dev
         source /opt/intel/oneapi/setvars.sh
         ```
         
-- Compile and Test
+## Compile and Test
     
-    ```bash
+```bash
     # python path is required if default python is 3.11 version (there is some bug with pybind11)
     # MacOS has some weird version issues with python versions (may be its due to brew installtion), so its good to specify the python version via PYTHON_EXECUTABLE while compiling
     # you can also use your python virtual environment executable as PYTHON_EXECUTABLE
@@ -62,66 +62,40 @@ git clone -b Brice/dev git@github.com:GeoEnergyLab-EPFL/BigWham.git BigWham_Dev
     # penny shape crack solution under Mode-I uniform loading with DD boundary conditions, you will get around 0.85 error in computed traction for the given mesh provided in the test folder
     cd ./build/src/examples
     python3 rep_test.py
-    ```
+```
     
 
-- Google tests compilation
+### Google tests compilation
     
-    ```bash
+```bash
     # case with google testing switched on
     mkdir build_gtests
     cmake -DCMAKE_CXX_COMPILER=/usr/local/Cellar/llvm/15.0.7_1/bin/clang++ -DPYTHON_EXECUTABLE=/usr/bin/python3 -DBIGWHAM_TESTING=ON ..
     make -j2
     ./BigWhamElasUnitTests
-    ```
+```
     
-- Mathematica interface
-    
-    ```bash
+### Mathematica interface
+```bash
     # case with mathematica interface (No threading with this option, to make it work with mathematical, issue with clang++)
     mkdir build_mathematica
     cmake -DCMAKE_CXX_COMPILER=/usr/local/Cellar/llvm/15.0.7_1/bin/clang++ -DPYTHON_EXECUTABLE=/usr/bin/python3 -DBIGWHAM_MATHEMATICA_INTERFACE=ON ..
     make -j2
     
-    ```
+```
     
-    - test `BIGWHAM_PROJECT_ROOT/interfaces/mathematica/BigWhamLink/Tests/BigWhamLink.nb`
+Test `BIGWHAM_PROJECT_ROOT/interfaces/mathematica/BigWhamLink/Tests/BigWhamLink.nb`
 
-```mathematica
+```wolfram
 (* Replace Paclet load directory to the following *)
 PacletDirectoryLoad["/home/ankit/geolab/dev_bigwham/build_mathematica/interfaces/mathematica"]
 << BigWhamLink`
 GetFilesDate[]
 ```
 
-- Some random things with OPENBLAS (IGNORE)
-    
-    ```bash
-    CXX=usr/local/Cellar/llvm/15.0.7_1/bin/clang++ cmake -DIL_MATH_VENDOR=OpenBLAS -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_PREFIX_PATH=/usr/local/Cellar/openblas/0.3.21/ -DCBLAS_INCLUDE_DIR=/usr/local/Cellar/openblas/0.3.21/include/ -DCMAKE_CXX_COMPILER=/  -DCMAKE_CXX_STANDARD=17 -DBIGWHAM_MATHEMATICA_INTERFACE=ON -DBIGWHAM_TESTING=ON ..
-    ```
-    
-    - Python interface using `sys`
-    
-    ```python
-    import sys
-    sys.path.append("ADD_YOUR_BIGWHAM_ROOT_FOLDER/build/interfaces/python")
-    ```
-    
-- Install clang using brew (Don’t use MacOS default clang++) [Use GCC recommended, Clang not working with Mathematica interface]
-    
-    [https://brew.sh/](https://brew.sh/)
-   
-```bash
-    
-    brew install llvm libomp
-    
-    # check the installation directory of clang++, you need it while compiling BigWham
-    # in my case it is
-    # /usr/local/Cellar/llvm/15.0.7_1/bin/clang++
-```
-    
----
-    
+
+
+
 ## OpenBLAS Installation
     
     - This may work if you have Apple M1/M2 Silicon chips instead of Intel (Not tested)
