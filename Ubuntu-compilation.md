@@ -31,9 +31,9 @@
         ```
         
 
-- Compile
+## Compile
     
-    ```bash
+    ```
     # CAUTION: YOU NEED CMAKE VERSION GREATER THAN 3.18
     ## Clone repo and switch to Brice/dev branch (you may need to setup ssh key for yr github account)
     sudo apt install git
@@ -69,7 +69,7 @@
     cmake -DBIGWHAM_MATHEMATICA_INTERFACE=ON ..
     make -j2
     
-    # case with openblas (not recommended)
+    # case with openblas
     mkdir build_openblas
     cd build_openblas
     cmake -DIL_MATH_VENDOR=OpenBLAS -DCBLAS_INCLUDE_DIR=/usr/include/x86_64-linux-gnu/openblas-pthread  ..
@@ -84,13 +84,13 @@
     make -j2
     ```
     
-- Python Interface
+## Python Interface
     
-    ```bash
+    ```
     python3 -m pip install jupyter scipy matplotlib numpy jupyterlab
     
     # you can edit your pythonpath
-    export PYTHONPATH="/home/ankit/geolab/BigWham/build/interfaces/python"
+    export PYTHONPATH="/home/FOO/BigWham/build/interfaces/python"
     
     # OR
     # DO as follows for virtualvenv
@@ -98,7 +98,7 @@
     vi ~/foo_venv/lib/python3.9/site-packages/.pth
     
     ## add the following line (change for your system)
-    /home/ankit/geolab/BigWham/build/interfaces/python
+    /home/FOO/BigWham/build/interfaces/python
     
     # quit the vim using `:q`
     
@@ -110,9 +110,9 @@
     ```
     
 
-- Python venv (or make it if you don’t have one)
+## Python virtual env using `venv`
     
-    ```bash
+    ```
     
     # make python venv (preferred) ~/foo_venv is name of the virtual env, you can have your own name
     sudo apt install python3-venv # try other versions otherwise
@@ -144,31 +144,30 @@
     
     ```
     
-- `pipenv`
+## Python virtual environment using `pipenv`
 
-```markdown
-```bash
+
+```
 python3 -m pip install --user pipenv
-```
-- go to folder where `Pipefile` is located
-```bash
+
+# go to folder where `Pipefile` is located
 pipenv install
-```
-- running python environment from `Pipefile`. Go to the directory where `Pipefile` is located and run the following command
-```bash
+
+# running python environment from `Pipefile`. Go to the directory where `Pipefile` is located and run the following command
+
 pipenv shell
-```
-- updating `Pipefile` and run the following command from the directory where `Pipefile` is located
-```bash
+
+# updating `Pipefile` and run the following command from the directory where `Pipefile` is located
+
 pipenv update
-```
-- You can run command in this virtual environment using
-```bash
+
+# You can run command in this virtual environment using
+
 pipenv run ls
-```
+
 ```
 
-Example `PipFile` for parent folder of the project
+#### Example `PipFile` for parent folder of the project
 
 ```markdown
 [[source]]
@@ -199,37 +198,37 @@ python_version = "3.10"
 
 ```
 
-- Mathematica interface
+## Mathematica interface
 
 ```mathematica
-PacletDirectoryLoad["/home/ankit/geolab/dev_bigwham/build/interfaces/mathematica"]
+PacletDirectoryLoad["/home/FOO/BigWham/build/interfaces/mathematica"]
 << BigWhamLink`
 $BigWhamVersion
 GetFilesDate[]
 ```
 
-### Test BigWham
+## Test BigWham
 
-```markdown
-## Run Penny shape test using T0 element
-- go to build folder
-```
+```bash
+# Run Penny shape test using T0 element
+## Go to build folder
+
 cd build
-```
+
 ## Test if Bigwham is working (assuming u are still in build folder)
-- This is T0 element penny shape crack solution
-- Expected error is 0.85
-```
+### This test is for T0 element penny shape crack solution
+### Expected error is 0.85
+
 cd src/examples
 ./rep_test
-```
+
 ## Run google tests
 - assuming you compiled using -DBIGWHAM_TESTING=ON
 **```
 cd build
 ./BigWhamElasUnitTest
 ```
-# Test mathematica interface
+## Test mathematica interface
 - use the following line in mathematica
 ```**
 PacletDirectoryLoad["/home/ankit/geolab/dev_bigwham/build/interfaces/mathematica"]
@@ -237,7 +236,7 @@ PacletDirectoryLoad["/home/ankit/geolab/dev_bigwham/build/interfaces/mathematica
 $BigWhamVersion
 GetFilesDate[]
 ```
-# Test the python inteface
+## Test the python inteface
 - install required packages
 ```
 python3 -m pip install jupyter scipy matplotlib numpy jupyterlab multimethod dill pygmsh
@@ -260,16 +259,12 @@ python3 ./rep_test.py
 ```
 ```
 
-- Clear RAM cache in linux
 
-```jsx
-sudo sync; echo 2 > /proc/sys/vm/drop_caches
+
+
+## Known issues
+
 ```
-
-
-- Known issues
-
-```bash
 # Issue with ONEAPI 2021
 INTEL MKL ERROR: /opt/intel/oneapi/mkl/2021.4.0/lib/intel64/libmkl_avx512.so.1: undefined symbol: mkl_sparse_optimize_bsr_trsm_i8.
 Intel MKL FATAL ERROR: Cannot load libmkl_avx512.so.1 or libmkl_def.so.1.
