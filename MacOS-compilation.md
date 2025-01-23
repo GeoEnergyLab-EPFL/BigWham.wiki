@@ -76,7 +76,7 @@ git clone -b Brice/dev git@github.com:GeoEnergyLab-EPFL/BigWham.git BigWham_Dev
     
 ```
     
-Test `BIGWHAM_PROJECT_ROOT/interfaces/mathematica/BigWhamLink/Tests/BigWhamLink.nb`
+- test `BIGWHAM_PROJECT_ROOT/interfaces/mathematica/BigWhamLink/Tests/BigWhamLink.nb`
 
 ```wolfram
 (* Replace Paclet load directory to the following *)
@@ -88,10 +88,10 @@ GetFilesDate[]
 
 
 
-## OpenBLAS Installation
+## OpenBLAS compilation
     
 - This may work if you have Apple M1/M2 Silicon chips instead of Intel (Not tested)
-- Mathematica interface has compilation issue while using openblas.
+- Mathematica interface has a compilation issue while using openblas.
 - Install OpenBLAS using [https://brew.sh/](https://brew.sh/)
 - [https://formulae.brew.sh/formula/openblas](https://formulae.brew.sh/formula/openblas)
     
@@ -102,7 +102,7 @@ GetFilesDate[]
     # Dont use Apple inbuilt gcc, blas or cmake
     # Install everything with brew
     # gcc@13 not working
-    # check on homebrew website if openblas is compatiable with gcc you are using
+    # check on homebrew website if openblas is compatible with gcc you are using
     brew install gcc@11 libomp openblas cmake
     
     cd bigwham_root_dir
