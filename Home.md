@@ -22,3 +22,5 @@ git clone -b Brice/dev git@github.com:GeoEnergyLab-EPFL/BigWham.git
 ### Tutorials
 
 [C++](https://github.com/GeoEnergyLab-EPFL/BigWham/wiki/Cpp--tutorial)
+[Python](https://github.com/GeoEnergyLab-EPFL/BigWham/wiki/Python-tutorial)
+[Julia](https://github.com/GeoEnergyLab-EPFL/BigWham/wiki/Julia-tutorial)
