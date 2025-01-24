@@ -29,7 +29,7 @@ make -j28
 ```bash
 # To compile with Julia interface, only GCC compiler is working
 # as CxxWrap seems to be compiled with GCC compilers
-git clone -b Brice/dev git@github.com:GeoEnergyLab-EPFL/BigWham.git
+git clone git@github.com:GeoEnergyLab-EPFL/BigWham.git
 srun --pty bash -l
 module purge
 module load python/3.10.0 openblas/latest gcc
