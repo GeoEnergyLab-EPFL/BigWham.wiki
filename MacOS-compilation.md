@@ -106,7 +106,6 @@ GetFilesDate[]
     brew install gcc@11 libomp openblas cmake
     
     cd bigwham_root_dir
-    git checkout Brice/dev
     mkdir build
     cd build
     
