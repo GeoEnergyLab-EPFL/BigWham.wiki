@@ -3,7 +3,7 @@
 
 ## Bigwham with python interface (PyBind11)
 ```bash
-git clone -b Brice/dev git@github.com:GeoEnergyLab-EPFL/BigWham.git
+git clone git@github.com:GeoEnergyLab-EPFL/BigWham.git
 # compile on specific nodes meant for running HPC codes
 srun --pty bash -l
 cd BigWham
