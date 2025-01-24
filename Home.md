@@ -1,13 +1,8 @@
-### Github Repo
-
-https://github.com/GeoEnergyLab-EPFL/BigWham
-
-Clone and change to `Brice/dev` branch
+Clone the repo
+- [https://github.com/GeoEnergyLab-EPFL/BigWham](https://github.com/GeoEnergyLab-EPFL/BigWham)
 
 ```bash
-# Tested for Python <= 3.10, GCC <= 12
-
-git clone -b Brice/dev git@github.com:GeoEnergyLab-EPFL/BigWham.git
+git clone git@github.com:GeoEnergyLab-EPFL/BigWham.git
 ```
 
 ### Compilation instructions
