@@ -34,9 +34,9 @@
 ## Compile
 ```bash
     # CAUTION: YOU NEED CMAKE VERSION GREATER THAN 3.18
-    ## Clone repo and switch to Brice/dev branch (you may need to setup ssh key for yr github account)
+    ## Clone repo (you may need to setup ssh key for your github account)
     sudo apt install git
-    git clone -b Brice/dev git@github.com:GeoEnergyLab-EPFL/BigWham.git
+    git clone git@github.com:GeoEnergyLab-EPFL/BigWham.git
     cd BigWham
     
     sudo apt install g++
