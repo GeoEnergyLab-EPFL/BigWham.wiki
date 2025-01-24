@@ -1,8 +1,8 @@
 - We suggest using GCC and Intel MKL (oneapi) for compilation.
-- Clone BigWham and change branch to `Brice/dev`
+- Clone BigWham
 
 ```bash
-git clone -b Brice/dev git@github.com:GeoEnergyLab-EPFL/BigWham.git BigWham_Dev
+git clone git@github.com:GeoEnergyLab-EPFL/BigWham.git BigWham_Dev
 ```
 
 - Install Intel MKL (follow the instructions) [😎 *NOTE MAY NOT WORK WITH APPLE SILICON CHIPS*, Try OpenBLAS ([OpenBLAS Installation](https://github.com/GeoEnergyLab-EPFL/BigWham/wiki/MacOS-compilation#openblas-installation) )]
