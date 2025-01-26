@@ -5,7 +5,7 @@
 git clone git@github.com:GeoEnergyLab-EPFL/BigWham.git BigWham
 ```
 
-- Install Intel MKL (follow the instructions) [😎 *NOTE MAY NOT WORK WITH APPLE SILICON CHIPS*, Try OpenBLAS ([OpenBLAS Installation](https://github.com/GeoEnergyLab-EPFL/BigWham/wiki/MacOS-compilation#openblas-installation) )]
+- Install Intel MKL (follow the instructions) [😎 *NOTE MAY NOT WORK WITH APPLE SILICON CHIPS*, Try OpenBLAS ([OpenBLAS Installation](https://github.com/GeoEnergyLab-EPFL/BigWham/wiki/MacOS-compilation#openblas-compilation) )]
     
     [https://www.intel.com/content/www/us/en/developer/tools/oneapi/base-toolkit-download.html?operatingsystem=mac&distributions=online](https://www.intel.com/content/www/us/en/developer/tools/oneapi/base-toolkit-download.html?operatingsystem=mac&distributions=online)
     
