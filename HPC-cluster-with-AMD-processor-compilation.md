@@ -36,7 +36,7 @@ module load python/3.10.0 openblas/latest gcc
 # may need to manually install git (check above)
 export PATH=$HOME/git/bin:$PATH
 cd BigWham
-git checkout Brice/dev
+git checkout main
 # install julia from website and run
 julia --project=.
 # the above command opens julia REPL
