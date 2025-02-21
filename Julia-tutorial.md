@@ -133,7 +133,7 @@ end
 
 ```
 
-## Griffith Crack (2D): Inverting for slip_rate given stressing rate
+## Griffith Crack (2D): Inverting for slip_rate given shear stressing rate
 
 ```julia
 using PyCall
