@@ -42,7 +42,7 @@ max_leaf_size = 100
 eta = 3.0
 eps_aca = 1.e-4
 
-kernel = "2DS0-H"
+kernel = "2DP0-H"
 elas_prop = [E, nu]
 num_threads = 8
 hmat = BEMatrix(coor, conn, kernel, elas_prop);
@@ -106,7 +106,7 @@ max_leaf_size = 100
 eta = 3.0
 eps_aca = 1.e-4
 
-kernel = "2DS0-H"
+kernel = "2DP0-H"
 elas_prop = [E, nu]
 # for num_threads in [4, 8, 16, 32, 64, 96, 128]
 for num_threads in [4, 8, 16, 32, 64, 96, 128]
