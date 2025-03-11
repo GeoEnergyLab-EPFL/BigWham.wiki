@@ -14,13 +14,13 @@ cd build
 # MAY BE YOU NEED TO LOCALLY INSTALL GIT in '$HOME/git' to git clone pybind11 BUT CAN TRY WITHOUT IT
 # https://git-scm.com/download/linux (INSTALL TARBALL)
 export PATH=$HOME/git/bin:$PATH
-
-cmake -DCMAKE_CXX_STANDARD=17 -DIL_MATH_VENDOR=OpenBLAS -DPython3_EXECUTABLE=/cm/shared/apps/python-3.10.0/bin/python3.10 ..
-make -j28
-# bigwham is installed now
 # Its better to make a python venv now using `/cm/shared/apps/python-3.10.0/bin/python3.10` python
 # install the following packages using pip
 # python3 -m pip install jupyter scipy matplotlib numpy jupyterlab ipykernel mpmath cmake py-ubjson dataclasses-json numba meshio numpy dill pygmsh multimethod pip -U
+cmake -DCMAKE_CXX_STANDARD=17 -DIL_MATH_VENDOR=OpenBLAS -DPython3_EXECUTABLE=/cm/shared/apps/python-3.10.0/bin/python3.10 ..
+make -j28
+# bigwham is installed now
+
 ```
 
 
