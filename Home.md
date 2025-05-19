@@ -13,6 +13,8 @@ git clone git@github.com:GeoEnergyLab-EPFL/BigWham.git
 
 [Ubuntu compilation](https://github.com/GeoEnergyLab-EPFL/BigWham/wiki/Ubuntu-compilation)
 
+[HPC cluster compilation with CUDA support enabled](https://github.com/GeoEnergyLab-EPFL/BigWham/wiki/Compilation-with-CUDA-support)
+
 
 ### Tutorials
 
