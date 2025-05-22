@@ -19,7 +19,7 @@ git checkout cuda_dev
 mkdir build
 cd build
 # Here to build BigWham with Cuda support and OpenBlas as the BLAS vendor :
-cmake -DIL_MATH_VENDOR=OpenBLAS -DBLAS_LIBRARIES=$OPENBLAS_ROOT/lib/libopenblas.so -DUSE_CUDA=ON -DCMAKE_BUILD_TYPE=Release ..
+cmake -DUSE_CUDA=ON -DCMAKE_BUILD_TYPE=Release ..
 make -j4
 ```
 
