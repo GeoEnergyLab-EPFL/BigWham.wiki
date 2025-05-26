@@ -110,11 +110,11 @@ GetFilesDate[]
     cd build
     
     ## check your cmake version
-    ## check folders of gcc, in my machine it is: /usr/local/Cellar/gcc/12.2.0/bin/g++-12
-    ## check folder of openblas, in my machine it is: /usr/local/Cellar/openblas/0.3.21/
+    ## check folders of gcc, in my machine it is: /opt/homebrew/Cellar/gcc\@11/11.5.0
+    ## check folder of openblas, in my machine it is: /opt/homebrew/Cellar/openblas/0.3.29
     ## update folder names according to the version installed in your machine in the following command
     ## You may give -DPython3_EXECUTABLE as python executable from your python virtual environment
-    cmake -DCMAKE_CXX_COMPILER=/usr/local/Cellar/gcc/12.2.0/bin/g++-12 -DIL_MATH_VENDOR=OpenBLAS -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_PREFIX_PATH=/usr/local/Cellar/openblas/0.3.21/ -DCBLAS_INCLUDE_DIR=/usr/local/Cellar/openblas/0.3.21/include/ -DCMAKE_CXX_STANDARD=17 -DBIGWHAM_MATHEMATICA_INTERFACE=OFF -DBIGWHAM_TESTING=ON ..
+    cmake -DCMAKE_CXX_COMPILER=/opt/homebrew/Cellar/gcc\@11/11.5.0/bin/g++-11  -DIL_MATH_VENDOR=OpenBLAS -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_PREFIX_PATH=/usr/local/Cellar/openblas/0.3.21/ -DCBLAS_INCLUDE_DIR=/opt/homebrew/Cellar/openblas/0.3.29/include -DCMAKE_CXX_STANDARD=17 -DBIGWHAM_MATHEMATICA_INTERFACE=OFF -DBIGWHAM_TESTING=ON ..
     # DONT forget to run make command (PyCharm does it in weird way, may be do it yourself in terminal)
     # -j  number of cores in CPU, you can use any number if you dont know it
     make -j8
