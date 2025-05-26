@@ -103,8 +103,9 @@ GetFilesDate[]
     # Install everything with brew
     # gcc@13 not working
     # check on homebrew website if openblas is compatible with gcc you are using
-    brew install gcc@11 libomp openblas cmake
-    
+    brew install gcc@11 libomp openblas
+    pip install cmake==3.25.0
+
     cd bigwham_root_dir
     mkdir build
     cd build
@@ -114,7 +115,7 @@ GetFilesDate[]
     ## check folder of openblas, in my machine it is: /opt/homebrew/Cellar/openblas/0.3.29
     ## update folder names according to the version installed in your machine in the following command
     ## You may give -DPython3_EXECUTABLE as python executable from your python virtual environment
-    cmake -DCMAKE_CXX_COMPILER=/opt/homebrew/Cellar/gcc\@11/11.5.0/bin/g++-11  -DIL_MATH_VENDOR=OpenBLAS -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_PREFIX_PATH=/usr/local/Cellar/openblas/0.3.21/ -DCBLAS_INCLUDE_DIR=/opt/homebrew/Cellar/openblas/0.3.29/include -DCMAKE_CXX_STANDARD=17 -DBIGWHAM_MATHEMATICA_INTERFACE=OFF -DBIGWHAM_TESTING=ON ..
+    cmake -DCMAKE_CXX_COMPILER=/opt/homebrew/Cellar/gcc\@11/11.5.0/bin/g++-11  -DIL_MATH_VENDOR=OpenBLAS -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_PREFIX_PATH=/opt/homebrew/openblas/0.3.29/ -DCBLAS_INCLUDE_DIR=/opt/homebrew/Cellar/openblas/0.3.29/include -DCMAKE_CXX_STANDARD=17 -DBIGWHAM_MATHEMATICA_INTERFACE=OFF -DBIGWHAM_TESTING=ON ..
     # DONT forget to run make command (PyCharm does it in weird way, may be do it yourself in terminal)
     # -j  number of cores in CPU, you can use any number if you dont know it
     make -j8
