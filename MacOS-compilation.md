@@ -37,7 +37,7 @@
     python install .
  ```
     
-## OpenBLAS compilation (Intel chips)
+## Compilation (Intel chips)
 
 - We suggest using GCC and Intel MKL (oneapi) for compilation.
 - Clone BigWham
