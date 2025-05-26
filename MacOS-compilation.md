@@ -14,11 +14,14 @@
     # Install everything with brew
     # check on homebrew website if openblas is compatible with gcc you are using
     # gcc above 12 is required for M chips
-    brew install python@3.12
-    python3.12.0 -m venv .venv
+    # It is recommned to use conda for python virtual env and install packages via it
+    
+    conda create -n bigwham_venv python=3.11
     brew install gcc@14 libomp openblas
-    source ~/.venv/bin/activate
-    pip install cmake==3.25.0
+    conda activate bigwham_venv
+
+    # install cmake
+    conda install pip scipy numpy jupyter ipykernel matplotlib cmake==3.25.0
 
     cd bigwham_root_dir
     mkdir build
@@ -36,7 +39,7 @@
     
    # Install python interface
     cd interfaces/python
-    python -m pip install .
+    pip install .
  ```
     
 ## Compilation (Intel chips)
