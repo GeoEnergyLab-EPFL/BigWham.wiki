@@ -14,6 +14,8 @@
     # Install everything with brew
     # check on homebrew website if openblas is compatible with gcc you are using
     # gcc above 12 is required for M chips
+    brew install python@3.12
+    python3 -m venv .venv
     brew install gcc@14 libomp openblas
     source ~/.venv/bin/activate
     pip install cmake==3.25.0
