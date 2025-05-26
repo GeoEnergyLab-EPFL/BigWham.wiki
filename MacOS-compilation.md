@@ -1,3 +1,44 @@
+
+
+## OpenBLAS compilation (Apple M chips)
+    
+- This may work if you have Apple M Silicon chips instead of Intel
+- Install OpenBLAS using [https://brew.sh/](https://brew.sh/)
+- [https://formulae.brew.sh/formula/openblas](https://formulae.brew.sh/formula/openblas)
+    
+```bash
+    # Note this may not work if you switch ON BigWham Mathematica interface
+    # so make sure that its turned off using -DBIGWHAM_MATHEMATICA_INTERFACE=OFF
+    
+    # Dont use Apple inbuilt gcc, blas or cmake
+    # Install everything with brew
+    # check on homebrew website if openblas is compatible with gcc you are using
+    # gcc above 12 is required for M chips
+    brew install gcc@14 libomp openblas
+    source ~/.venv/bin/activate
+    pip install cmake==3.25.0
+
+    cd bigwham_root_dir
+    mkdir build
+    cd build
+    
+    ## check your cmake version
+    ## check folders of gcc, in my machine it is: /opt/homebrew/Cellar/gcc\@14/14.2.0
+    ## check folder of openblas, in my machine it is: /opt/homebrew/Cellar/openblas/0.3.29
+    ## update folder names according to the version installed in your machine in the following command
+    ## You may give -DPython3_EXECUTABLE as python executable from your python virtual environment
+    cmake -DCMAKE_CXX_COMPILER=/opt/homebrew/Cellar/gcc\@14/14.2.0/bin/g++-14 -DCMAKE_C_COMPILER=/opt/homebrew/Cellar/gcc\@14/14.2.0/bin/gcc-14  -DIL_MATH_VENDOR=OpenBLAS   -DCMAKE_PREFIX_PATH=/opt/homebrew/Cellar/openblas/0.3.29/  -DCBLAS_INCLUDE_DIR=/opt/homebrew/Cellar/openblas/0.3.29/include -DCMAKE_CXX_STANDARD=17 -DBIGWHAM_MATHEMATICA_INTERFACE=OFF -DBIGWHAM_TESTING=ON ..
+    # DONT forget to run make command (PyCharm does it in weird way, may be do it yourself in terminal)
+    # -j  number of cores in CPU, you can use any number if you dont know it
+    make -j8
+    
+   # Install python interface
+    cd interfaces/python
+    python install .
+ ```
+    
+## OpenBLAS compilation (Intel chips)
+
 - We suggest using GCC and Intel MKL (oneapi) for compilation.
 - Clone BigWham
 
@@ -15,7 +56,7 @@ git clone git@github.com:GeoEnergyLab-EPFL/BigWham.git BigWham
         source /opt/intel/oneapi/setvars.sh
         ```
         
-## Compile and Test
+### Compile and Test
     
 ```bash
     # python path is required if default python is 3.11 version (there is some bug with pybind11)
@@ -86,44 +127,3 @@ GetFilesDate[]
 ```
 
 
-
-
-## OpenBLAS compilation
-    
-- This may work if you have Apple M1/M2 Silicon chips instead of Intel (Not tested)
-- Mathematica interface has a compilation issue while using openblas.
-- Install OpenBLAS using [https://brew.sh/](https://brew.sh/)
-- [https://formulae.brew.sh/formula/openblas](https://formulae.brew.sh/formula/openblas)
-    
-```bash
-    # Note this may not work if you switch ON BigWham Mathematica interface
-    # so make sure that its turned off using -DBIGWHAM_MATHEMATICA_INTERFACE=OFF
-    
-    # Dont use Apple inbuilt gcc, blas or cmake
-    # Install everything with brew
-    # gcc@13 not working
-    # check on homebrew website if openblas is compatible with gcc you are using
-    brew install gcc@11 libomp openblas
-    pip install cmake==3.25.0
-
-    cd bigwham_root_dir
-    mkdir build
-    cd build
-    
-    ## check your cmake version
-    ## check folders of gcc, in my machine it is: /opt/homebrew/Cellar/gcc\@11/11.5.0
-    ## check folder of openblas, in my machine it is: /opt/homebrew/Cellar/openblas/0.3.29
-    ## update folder names according to the version installed in your machine in the following command
-    ## You may give -DPython3_EXECUTABLE as python executable from your python virtual environment
-    cmake -DCMAKE_CXX_COMPILER=/opt/homebrew/Cellar/gcc\@11/11.5.0/bin/g++-11  -DIL_MATH_VENDOR=OpenBLAS -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_PREFIX_PATH=/opt/homebrew/openblas/0.3.29/ -DCBLAS_INCLUDE_DIR=/opt/homebrew/Cellar/openblas/0.3.29/include -DCMAKE_CXX_STANDARD=17 -DBIGWHAM_MATHEMATICA_INTERFACE=OFF -DBIGWHAM_TESTING=ON ..
-    # DONT forget to run make command (PyCharm does it in weird way, may be do it yourself in terminal)
-    # -j  number of cores in CPU, you can use any number if you dont know it
-    make -j8
-    
-    # Test if Bigwham is working (assuming u are still in build folder)
-    # This is T0 element penny shape crack solution
-    # Expected error is 0.85
-    cd src/examples
-    ./rep_test
- ```
-    
