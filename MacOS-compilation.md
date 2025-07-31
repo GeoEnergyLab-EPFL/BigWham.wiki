@@ -1,6 +1,6 @@
 ## Apple BLAS compilation (not tested properly)
 - use apple clang (not gcc or homebrew)
-- use python vnenv installed via conda
+- use python venv installed via conda
 - use julia via official channel (they have one line command to install on their website)
 ```
 conda create -n bigwham_venv python=3.11
