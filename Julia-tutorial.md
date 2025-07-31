@@ -2,15 +2,13 @@
 ```julia
 # Julia code blocks use ##
 ## %%
-using Pkg
-Pkg.add("Plots")
-Pkg.add("PyCall")
-Pkg.add("LinearAlgebra")
-Pkg.add("SparseArrays")
-Pkg.add("LaTeXStrings")
+# using Pkg
+# Pkg.add("Plots")
+# Pkg.add("LinearAlgebra")
+# Pkg.add("SparseArrays")
+# Pkg.add("LaTeXStrings")
 
 ## %%
-using PyCall
 using LinearAlgebra
 using SparseArrays
 using Plots
@@ -42,7 +40,7 @@ max_leaf_size = 100
 eta = 3.0
 eps_aca = 1.e-4
 
-kernel = "2DP0-H"
+kernel = "2DS0-H"
 elas_prop = [E, nu]
 num_threads = 8
 hmat = BEMatrix(coor, conn, kernel, elas_prop);
@@ -69,13 +67,11 @@ println("Total time for $num_iter iterations: $total_time seconds")
 ## %%
 using Pkg
 Pkg.add("Plots")
-Pkg.add("PyCall")
 Pkg.add("LinearAlgebra")
 Pkg.add("SparseArrays")
 Pkg.add("LaTeXStrings")
 
 ## %%
-using PyCall
 using LinearAlgebra
 using SparseArrays
 using Plots
@@ -106,7 +102,7 @@ max_leaf_size = 100
 eta = 3.0
 eps_aca = 1.e-4
 
-kernel = "2DP0-H"
+kernel = "2DS0-H"
 elas_prop = [E, nu]
 # for num_threads in [4, 8, 16, 32, 64, 96, 128]
 for num_threads in [4, 8, 16, 32, 64, 96, 128]
@@ -136,7 +132,6 @@ end
 ## Griffith Crack (2D): Inverting for slip_rate given shear stressing rate
 
 ```julia
-using PyCall
 using LinearAlgebra
 using SparseArrays
 using Plots
@@ -170,7 +165,7 @@ max_leaf_size = 100
 eta = 3.0
 eps_aca = 1.e-4
 
-kernel = "2DP0-H"
+kernel = "2DS0-H"
 elas_prop = [E, nu]
 num_threads = 16
 h = BEMatrix(coor, conn, kernel, elas_prop, num_threads)
