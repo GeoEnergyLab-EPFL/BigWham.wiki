@@ -1,4 +1,40 @@
+## Apple BLAS compilation (not tested properly)
+- use apple clang (not gcc or homebrew)
+- use python vnenv installed via conda
+- use julia via official channel (they have one line command to install on their website)
+```
+conda create -n bigwham_venv python=3.11
+conda activate bigwham_venv
+conda install pip scipy numpy jupyter ipykernel matplotlib cmake==3.25.0
 
+cd bigwham_root_dir
+git checkout -b apple_blas
+mkdir build_apple_blas
+cd build_apple_blas
+cmake .. \
+    -DCMAKE_BUILD_TYPE=Release \
+    -DCMAKE_C_COMPILER=/usr/bin/clang \
+    -DCMAKE_CXX_COMPILER=/usr/bin/clang++ \
+    -DCMAKE_CXX_FLAGS="-Wno-deprecated-declarations" \
+    -DIL_MATH_VENDOR=Apple \
+    -DBIGWHAM_TESTING=ON \
+    -DBIGWHAM_PYTHON_INTERFACE=ON \
+    -DBIGWHAM_JULIA_INTERFACE=ON \
+    -DBIGWHAM_MATHEMATICA_INTERFACE=OFF \
+    -DBIGWHAM_DEV_EXAMPLE=OFF \
+    -DJULIA_EXECUTABLE="julia --project=/Users/FOO/FOO_PROJECT" \
+    -DIL_TESTING=OFF
+make -j8
+
+## Install python interface
+cd interfaces/python
+pip install .
+
+## For Julia interface 
+# julia --project=/Users/FOO/FOO_PROJECT
+# using Pkg; Pkg.add(["CairoMakie", "CodecZlib", "Conda", "CxxWrap", "DiffEqDevTools", "DifferentialEquations", "IJulia", "JLD2", "Krylov", "LaTeXStrings", "LinearMaps", "LoggingExtras", "MAT", "Plots"])
+# include("/Users/FOO/BigWham/build_apple_blas/interfaces/julia/bigwham4jl.jl");
+```
 
 ## OpenBLAS compilation (Apple M chips)
     
