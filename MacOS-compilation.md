@@ -3,10 +3,17 @@
 - use python venv installed via conda
 - use julia via official channel (they have one line command to install on their website)
 ```
+## for python
 conda create -n bigwham_venv python=3.11
 conda activate bigwham_venv
 conda install pip scipy numpy jupyter ipykernel matplotlib cmake==3.25.0
 
+## for julia
+julia --project=/Users/FOO/FOO_PROJECT
+# in julia repl
+|> using Pkg; Pkg.add(["CairoMakie", "CodecZlib", "Conda", "CxxWrap", "DiffEqDevTools", "DifferentialEquations", "IJulia", "JLD2", "Krylov", "LaTeXStrings", "LinearMaps", "LoggingExtras", "MAT", "Plots"])
+
+## for compilation
 cd bigwham_root_dir
 git checkout -b apple_blas
 mkdir build_apple_blas
@@ -31,8 +38,7 @@ cd interfaces/python
 pip install .
 
 ## For Julia interface 
-# julia --project=/Users/FOO/FOO_PROJECT
-# using Pkg; Pkg.add(["CairoMakie", "CodecZlib", "Conda", "CxxWrap", "DiffEqDevTools", "DifferentialEquations", "IJulia", "JLD2", "Krylov", "LaTeXStrings", "LinearMaps", "LoggingExtras", "MAT", "Plots"])
+# just use following in your julia script
 # include("/Users/FOO/BigWham/build_apple_blas/interfaces/julia/bigwham4jl.jl");
 ```
 
