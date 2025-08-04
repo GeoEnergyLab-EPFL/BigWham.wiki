@@ -14,9 +14,9 @@ julia --project=/Users/FOO/FOO_PROJECT
 |> using Pkg; Pkg.add(["CairoMakie", "CodecZlib", "Conda", "CxxWrap", "DiffEqDevTools", "DifferentialEquations", "IJulia", "JLD2", "Krylov", "LaTeXStrings", "LinearMaps", "LoggingExtras", "MAT", "Plots"])
 
 ## for compilation
-git clome git@github.com:GeoEnergyLab-EPFL/BigWham.git bigwham_root_dir
+git clone git@github.com:GeoEnergyLab-EPFL/BigWham.git bigwham_root_dir
 cd bigwham_root_dir
-git checkout -b apple_blas
+git checkout apple_blas
 mkdir build_apple_blas
 cd build_apple_blas
 cmake .. \
