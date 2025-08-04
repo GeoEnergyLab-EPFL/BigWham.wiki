@@ -19,6 +19,8 @@ cd bigwham_root_dir
 git checkout apple_blas
 mkdir build_apple_blas
 cd build_apple_blas
+
+# if you have trouble cloning and installing pybind11, you can install it using `conda install pybind11` and then it should work
 cmake .. \
     -DCMAKE_BUILD_TYPE=Release \
     -DCMAKE_C_COMPILER=/usr/bin/clang \
